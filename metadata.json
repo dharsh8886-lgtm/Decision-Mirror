@@ -1,0 +1,8 @@
+{
+  "name": "Remix Decision Mirror",
+  "description": "See the possibilities before making your decisions. An AI-powered personal decision-support platform for exploring choices, comparing risks and opportunities, running financial simulations, and visualizing future scenarios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
